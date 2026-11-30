@@ -208,6 +208,174 @@
     {
       "name": "Gđ em Sơn (Chũ)",
       "slug": "son-chu"
+    },
+    {
+      "name": "Gđ em Chiến (Tân Thành T Sơn)",
+      "slug": "chien-tan-thanh-t-son"
+    },
+    {
+      "name": "Gđ em Việt (Vườn Bầu T Sơn)",
+      "slug": "viet-vuon-bau-t-son"
+    },
+    {
+      "name": "Gđ em Dũng (TT, Trường Sơn)",
+      "slug": "dung-tt-truong-son"
+    },
+    {
+      "name": "Gđ em Phú (Chẳm, T Sơn)",
+      "slug": "phu-cham-t-son"
+    },
+    {
+      "name": "Gđ em Huyền (xã Huyền Sơn)",
+      "slug": "huyen-xa-huyen-son"
+    },
+    {
+      "name": "Gđ em Hợi (Múc, T Sơn)",
+      "slug": "hoi-muc-t-son"
+    },
+    {
+      "name": "Gđ bạn Hồng Kỷ (Mới, TSơn)",
+      "slug": "hong-ky-moi-tson"
+    },
+    {
+      "name": "Gđ em Thắng (Mới, T Sơn)",
+      "slug": "thang-moi-t-son"
+    },
+    {
+      "name": "Gđ em Vĩnh (Rén, Trường Sơn)",
+      "slug": "vinh-ren-truong-son"
+    },
+    {
+      "name": "Gđ em Tân (NL, Trường Sơn)",
+      "slug": "tan-nl-truong-son"
+    },
+    {
+      "name": "Gđ bạn Lan (Chẽ, Trường Sơn)",
+      "slug": "lan-che-truong-son"
+    },
+    {
+      "name": "Gđ bạn Nhu (Chẽ, Trường Sơn)",
+      "slug": "nhu-che-truong-son"
+    },
+    {
+      "name": "Gđ em Văn Minh (V Bầu TSơn)",
+      "slug": "van-minh-v-bau-tson"
+    },
+    {
+      "name": "Gđ bạn Khai (Còng)",
+      "slug": "khai-cong"
+    },
+    {
+      "name": "Gđ bạn Chí (Quýt)",
+      "slug": "chi-quyt"
+    },
+    {
+      "name": "Gđ bạn Khai (Quýt)",
+      "slug": "khai-quyt"
+    },
+    {
+      "name": "Gđ em Công (Quýt)",
+      "slug": "cong-quyt"
+    },
+    {
+      "name": "Gđ em Tuấn (Y Dũng, BG)",
+      "slug": "tuan-y-dung-bg"
+    },
+    {
+      "name": "Gđ em Đoàn (Đồi Ngô)",
+      "slug": "doan-doi-ngo"
+    },
+    {
+      "name": "Gđ em Khánh (Đồi Ngô)",
+      "slug": "khanh-doi-ngo"
+    },
+    {
+      "name": "Gđ em Cộng (Khám Lạng)",
+      "slug": "cong-kham-lang"
+    },
+    {
+      "name": "Gđ em Ninh (Khám Lạng)",
+      "slug": "ninh-kham-lang"
+    },
+    {
+      "name": "Gđ em cháu Nga Hiệu (Cẩm Lý)",
+      "slug": "chau-nga-hieu-cam-ly"
+    },
+    {
+      "name": "Gđ chị Thời (Suối Mỡ)",
+      "slug": "thoi-suoi-mo"
+    },
+    {
+      "name": "Gđ cô Hảo (Đồi Ngô)",
+      "slug": "hao-doi-ngo"
+    },
+    {
+      "name": "Gđ em Thành Thoa (Đồi Ngô)",
+      "slug": "thanh-thoa-doi-ngo"
+    },
+    {
+      "name": "Gđ em Thuý Lượng (Đồi Ngô)",
+      "slug": "thuy-luong-doi-ngo"
+    },
+    {
+      "name": "Gđ em Đại Thành (Bảo Đài)",
+      "slug": "dai-thanh-bao-dai"
+    },
+    {
+      "name": "Gđ em Thanh (Đồi Ngô)",
+      "slug": "thanh-doi-ngo"
+    },
+    {
+      "name": "Gđ em Thường (Khám Lạng)",
+      "slug": "thuong-kham-lang"
+    },
+    {
+      "name": "Gđ em Tú (Đồi Ngô)",
+      "slug": "tu-doi-ngo"
+    },
+    {
+      "name": "Gđ em Vân (Lan Mẫu)",
+      "slug": "van-lan-mau"
+    },
+    {
+      "name": "Gđ chị Ba (Lan Mẫu)",
+      "slug": "ba-lan-mau"
+    },
+    {
+      "name": "Gđ anh Tuấn (Lục Sơn)",
+      "slug": "tuan-luc-son"
+    },
+    {
+      "name": "Gđ em Sáng (Vũ Xá)",
+      "slug": "sang-vu-xa"
+    },
+    {
+      "name": "Gđ em Giang (Tân Mộc Phố)",
+      "slug": "giang-tan-moc-pho"
+    },
+    {
+      "name": "Gđ em Ngọc Thuý (Đồi Ngô)",
+      "slug": "ngoc-thuy-doi-ngo"
+    },
+    {
+      "name": "Gđ em Tiệp (Đồi Ngô)",
+      "slug": "tiep-doi-ngo"
+    },
+    {
+      "name": "Ông Minh (Bãi Đá)",
+      "slug": "ong-minh-bai-da"
+    },
+    {
+      "name": "Gđ em Ngà (Đ Ngô)",
+      "slug": "nga-d-ngo"
+    },
+    {
+      "name": "Gđ em Hiến (K Lạng)",
+      "slug": "hien-k-lang"
+    },
+    {
+      "name": "Các thầy giáo, cô giáo, cô chú/anh/chị nhân viên trường THCS Lục Sơn",
+      "slug": "thcs-luc-son"
     }
   ],
   "guestbookApi": "https://script.google.com/macros/s/AKfycbxmZK4n-ZG8eY40r_JeVngPtWuR1vWMfG48NDKh43IO2dbehjpevThxZVh52eaHZjtCBg/exec",
