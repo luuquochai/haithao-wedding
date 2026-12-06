@@ -44,8 +44,8 @@
   "ceremonyTime": "10:00",
   "ceremonyDate": "2026-12-20",
   "ceremonyLunar": "Tức ngày 12 tháng 11 năm Bính Ngọ",
-  "partyDate": "2026-12-19",
-  "partyTime": "15:00",
+  "partyDate": "2026-12-20",
+  "partyTime": "08:00",
   "partyLunar": "Tức ngày 11 tháng 11 năm Bính Ngọ",
   "monthPrefix": "THÁNG ",
   "countdownPast": "Đã diễn ra",
@@ -72,7 +72,15 @@
   "guestbook": [],
   "guestbookNamePlaceholder": "Nhập tên*",
   "guestbookMessagePlaceholder": "Nhập lời chúc*",
-  "gifts": [],
+  "gifts": [
+    {
+      "label": "",
+      "bank": "",
+      "number": "",
+      "holder": "",
+      "qr": ""
+    }
+  ],
   "saveQrLabel": "",
   "music": {
     "enabled": true,
