@@ -7,7 +7,7 @@
   function fmtDate(s) { var m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(s || ''); return m ? (+m[3]) + ' tháng ' + (+m[2]) + ', ' + m[1] : ''; }
   // base: site root URL ending with "/", e.g. https://user.github.io/repo/
   function describe(c) {
-    var d = fmtDate(c.ceremonyDate || c.partyDate), place = String(c.venueAddress || '').split('\n')[0].trim();
+    var d = fmtDate(c.partyDate || c.ceremonyDate), place = String(c.venueAddress || '').split('\n')[0].trim();
     return 'Trân trọng kính mời quý khách đến chung vui ngày trọng đại cùng gia đình chúng tôi.' + (d ? ' Tổ chức ngày ' + d : '') + (place ? ' tại ' + place : '') + '.';
   }
   function build(c, base) {
