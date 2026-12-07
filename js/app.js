@@ -17,7 +17,8 @@
   function setDerived(map) { Object.keys(map).forEach(function (k) { C['_' + k] = map[k]; }); }
   function derive() {
     var cd = parseDate(C.ceremonyDate), pd = parseDate(C.partyDate), o = {};
-    if (cd) { o.ceremonyWeekday = weekday(cd); o.ceremonyDay = pad(cd.d); o.ceremonyMonth = (C.monthPrefix || '') + pad(cd.m); o.ceremonyYear = String(cd.y); o.envelopeDate = cd.d + ' tháng ' + cd.m + ', ' + cd.y; }
+    if (cd) { o.ceremonyWeekday = weekday(cd); o.ceremonyDay = pad(cd.d); o.ceremonyMonth = (C.monthPrefix || '') + pad(cd.m); o.ceremonyYear = String(cd.y); }
+    var ed = pd || cd; if (ed) o.envelopeDate = ed.d + ' tháng ' + ed.m + ', ' + ed.y; // envelope shows the main (party) date
     if (pd) { o.partyWeekday = weekday(pd); o.partyDay = pad(pd.d); o.partyMonth = (C.monthPrefix || '') + pad(pd.m); o.partyYear = String(pd.y); }
     o.ceremonyAtTime = (C.ceremonyAtPrefix || '') + ' ' + (C.ceremonyTime || '');
     setDerived(o);
