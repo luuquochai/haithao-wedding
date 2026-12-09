@@ -37,7 +37,7 @@
       ['dressTitle', 'Tiêu đề dress code', 't'], ['dressDesc', 'Mô tả dress code', 't']], 'dress'],
     ['Lịch trình', [['timelineTitle', 'Tiêu đề', 't']], 'timeline'],
     ['Sổ lưu bút', [['guestbookTitle', 'Tiêu đề', 't'], ['guestbookApi', 'Link Apps Script (nơi nhận & duyệt lời chúc; để trống = lời chúc chỉ lưu trên máy người gửi)', 'url', 'wide'], ['guestbookSubmit', 'Nút gửi', 't'], ['guestbookNamePlaceholder', 'Placeholder tên', 't'], ['guestbookMessagePlaceholder', 'Placeholder lời chúc', 't']], 'guestbook'],
-    ['Hộp quà', [['giftTitle', 'Tiêu đề', 't'], ['giftHint', 'Dòng gợi ý', 't'], ['saveQrLabel', 'Nhãn nút lưu QR', 't']], 'gifts'],
+    ['Hộp quà', [['showGifts', 'Hiện section Hộp quà mừng (1 = hiện, 0 = ẩn)', 'num'], ['giftTitle', 'Tiêu đề', 't'], ['giftHint', 'Dòng gợi ý', 't'], ['saveQrLabel', 'Nhãn nút lưu QR', 't']], 'gifts'],
     ['Khách mời', [['guestPrefix', 'Chữ trước tên khách (VD: TRÂN TRỌNG KÍNH MỜI:)', 't', 'wide'], ['partyTitle', 'Chữ khi KHÔNG có tên khách (link thường)', 't', 'wide']], 'guests'],
     ['Chân trang & Nhạc', [['thankYou', 'Lời cảm ơn', 'area', 'wide']], 'music']
   ];
